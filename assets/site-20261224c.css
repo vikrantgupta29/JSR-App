@@ -291,3 +291,7 @@ details p{padding:0 0 20px;max-width:44em}
 .split.solo>div{max-width:860px}
 .phero .pic.cut img{object-fit:contain}
 .nb{white-space:nowrap}
+.cap{font-size:.92rem;line-height:1.45;margin-top:12px;color:var(--muted)}
+.band.deep .cap{color:rgba(255,255,255,.72)}
+@media(min-width:900px){.gallery.four{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery.four figure:first-child{grid-column:auto;grid-row:auto;display:block}.gallery.four figure:first-child img{aspect-ratio:5/3}}
+@media(min-width:1280px){.gallery.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
